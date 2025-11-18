@@ -496,6 +496,9 @@
 \newcommand\moduleWrk[1]{%   % 实习工作 Works
     \module{#1}{\faBriefcase}%
 }
+\newcommand\moduleDtl[1]{%   % 详细描述 Details
+    \module{#1}{\faInfoCircle}%
+}
 
 % ============
 % 五、其他设置
@@ -509,3 +512,7 @@
     anchorcolor = Main,
     citecolor   = Main,
 ]{hyperref}
+
+\newcommand\srLinkIcon[2][0.9]{%
+  \href{#2}{\textcolor{Main}{\raisebox{-0.15ex}{\scalebox{#1}{\faLink}}}}%
+}
