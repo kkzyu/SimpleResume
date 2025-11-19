@@ -97,7 +97,8 @@
 ]{geometry}                % 设置纸张、页边距
 \RequirePackage{indentfirst}
 \setlength\parindent{0em}  % 设置缩进
-\linespread{1.3}           % 行距
+\linespread{1.15}          % 行距（更紧凑）
+\setlength{\parskip}{0pt}  % 段前后间距为0
 \pagestyle{empty}          % 设置页面风格
 
 % 配置颜色
@@ -251,12 +252,12 @@
         }{%
             \scshape{\textbf{\@nameEn}}\par%
         }
-        \vspace{2ex}\par
+        \vspace{1ex}\par
     }
 }
 \newcommand\makeheader{%                  % 生成个人信息模块
     \begin{minipage}{\textwidth}
-        \huge\vspace{3ex}\par\normalsize  % 页首空白
+        \huge\vspace{2ex}\par\normalsize  % 页首空白更紧
         \ifthenelse{%                     % 判断是否指定了照片
             \equal{\@photopath}{}%
         }{%                               % 未指定照片的情况
@@ -288,13 +289,13 @@
 % 模块标题
 \RequirePackage{titlesec}
 \titleformat{\section}{%         % 修改基础标题样式 
-        \vspace{0.5ex}%          % 上边距
+        \vspace{0.2ex}%          % 上边距更紧
         \sffamily\Large\raggedright%
     }%                           % 字体字号、左对齐
     {}%                          % 可添加前缀
     {0em}%                       % 缩进
     {}%                          % 可插入代码
-    [\titlerule\vspace{0.5ex}]   % 下加横线
+    [\titlerule\vspace{0.2ex}]   % 下加横线更紧
 \newcommand\module[2]{%          % 定制module标题样式
     \section{\texorpdfstring{%
         \color{Main}%
@@ -306,6 +307,7 @@
 \RequirePackage{array}
 \RequirePackage{longtable}
 \setlength\LTpre{0em}        % 取消长表和前文的间距
+\setlength\LTpost{0em}       % 取消长表与后文的间距
 \newenvironment{timeline}{%  % 时间轴环境
     \begin{longtable}{%
         p{0.20\textwidth}<{\raggedleft}|%
@@ -313,7 +315,7 @@
     }%                       % 设置两列的列宽
 }{
     \end{longtable}
-    \vspace{2ex}%            % 下边距
+    \vspace{0.8ex}%          % 下边距更紧
 }
 \newenvironment{form}{%      % 表单样式
     \begin{longtable}{%
@@ -322,7 +324,7 @@
     }%                       % 设置两列的列宽
 }{%
     \end{longtable}
-    \vspace{2ex}%            % 下边距
+    \vspace{0.8ex}%          % 下边距更紧
 }
 \newcommand\event[2]{%       % 时间轴或表单上的事件
     \sffamily{\textbf{#1}} & #2 \\%
@@ -380,7 +382,7 @@
 % 细节清单（表格内列表）
 \newenvironment{details}{%
     \begin{itemize}[
-        leftmargin = 2em,
+        leftmargin = 1.6em,  % 列表左边距略收紧
         partopsep  = -1.5em,
     ]%
 }{%

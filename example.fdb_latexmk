@@ -1,5 +1,5 @@
 # Fdb version 4
-["pdflatex"] 1763483148.33863 "f:/202507/cv/SimpleResume/example.tex" "example.pdf" "example" 1763483153.67974 0
+["pdflatex"] 1763526440.22021 "f:/202507/cv/SimpleResume/example.tex" "example.pdf" "example" 1763526445.78278 0
   "C:/Users/19357/AppData/Local/MiKTeX/miktex/data/le/xetex/xelatex.fmt" 1763452701 37531840 948c327e0f88cf47580a12ed02ee0b2e ""
   "E:/miktex/fonts/tfm/adobe/zapfding/pzdr.tfm" 1136743454 1528 7e12f4c0fcf5a072cebdcfbfc610f54c ""
   "E:/miktex/fonts/tfm/public/cm/cmr10.tfm" 1136765053 1296 45809c5a464d5f32c8f98ba97c1bb47f ""
@@ -78,11 +78,11 @@
   "E:/miktex/tex/xelatex/xecjk/xeCJK.cfg" 1659726270 408 7369c27beaa819c5f46de3795b22ee3e ""
   "E:/miktex/tex/xelatex/xecjk/xeCJK.sty" 1659726270 183137 ed372550124703b2b73cbcc0b47cb20f ""
   "E:/miktex/tex/xelatex/xecjk/xeCJKfntef.sty" 1659726270 39577 b470f8a1dbecc9c45c9bf05ca7db9188 ""
-  "SimpleResume.cls" 1763480333 15979 6250d20706a44121ef94a4d0f9b1d46b ""
-  "example.aux" 1763483152 1234 a6b268aca4118d6b7c5e34db5f0d8c8a "pdflatex"
-  "example.out" 1763483152 375 7604fe77a2639df10ca15b6437481c7a "pdflatex"
-  "example.tex" 1763483146 3052 2b1070c96896eb349204028eea00ce99 ""
-  "f:/202507/cv/SimpleResume/example.tex" 1763483146 3052 2b1070c96896eb349204028eea00ce99 ""
+  "SimpleResume.cls" 1763524575 16167 14e85d90b6feaf717584d54aaf7e0ada ""
+  "example.aux" 1763526444 1234 a6b268aca4118d6b7c5e34db5f0d8c8a "pdflatex"
+  "example.out" 1763526444 375 7604fe77a2639df10ca15b6437481c7a "pdflatex"
+  "example.tex" 1763526439 4114 4c73345b083a41733059e445f4648db3 ""
+  "f:/202507/cv/SimpleResume/example.tex" 1763526439 4114 4c73345b083a41733059e445f4648db3 ""
   (generated)
   "example.aux"
   "example.log"
